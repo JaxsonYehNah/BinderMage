@@ -1,29 +1,41 @@
-<p align="center"><img src="logo.png" alt="MTG Card Scanner" width="180"></p>
+<p align="center">
+  <img src="logo.png" width="144" alt="Four fanned BinderMage cards">
+</p>
+<h1 align="center">BinderMage</h1>
+<p align="center"><strong>Card scanner &amp; collection manager</strong><br><em>Every card has its place.</em></p>
 
-# MTG Card Scanner
+<p align="center">
+  <a href="https://github.com/JaxsonYehNah/BinderMage/releases/latest"><strong>Download BinderMage for Windows ↗</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/JaxsonYehNah/BinderMage/releases">Release notes</a>
+  &nbsp; · &nbsp; <a href="https://github.com/JaxsonYehNah/BinderMage/issues">Report an issue</a>
+</p>
 
-A Windows desktop companion for Magic: The Gathering collectors and Commander players. Scan cards with a webcam, organise your collection and build decks from the cards you own.
+---
 
-**[Download the latest Windows installer](https://github.com/JaxsonYehNah/mtgcardscanner/releases/latest/download/MTG-Card-Scanner-Setup.exe)**
+Scan a stack of Magic: The Gathering cards, check each printing and see which cards you still need for your decks and sets.
 
-## Features
+| At the sorting table | At the deck box |
+| --- | --- |
+| Scan with your webcam and confirm the set, collector number and finish. | See which copies are available and which are already in decks. |
+| Organise cards by folder and find where you put a particular printing. | Check Commander brackets, scan for combos and lock a finished deck. |
+| Track missing cards, finishes and prices across your collection. | Import and export Archidekt decks or request a review based on your game plan. |
 
-- Webcam card scanning and exact printing selection
-- Collection folders, want lists, prices, and set completion tracking
-- Commander deck management, bracket and legality checks, combo scanning, and AI-assisted deck reviews
-- Archidekt deck import and export
-- Local backups and signed in-app updates
+## Get started
 
-## Getting started
+1. Download the **setup EXE** from the [latest release](https://github.com/JaxsonYehNah/BinderMage/releases/latest) on a 64-bit Windows 10 or 11 PC. Windows may show an unknown publisher prompt because the installer is unsigned.
+2. Open **BinderMage** from the Start menu and choose a webcam in **Settings → Scanner**.
+3. Scan a few cards, confirm their printings and save the batch to a folder.
 
-1. Download and run the setup on a 64-bit Windows 10 or 11 PC. The required .NET runtime is bundled. Windows may display an unknown publisher prompt for the installer.
-2. Open MTG Card Scanner from the Start menu and select your camera under Settings → Scanner.
-3. Optionally sign in to your own Archidekt account under Settings → Archidekt, and add your own OpenAI project API key under Settings → ChatGPT. API usage may incur charges.
+Your collection, backups and preferences live in your Windows profile. Card images are cached as you browse. You can download the artwork for offline use in **Settings → Storage**.
 
-Your collection, preferences, and backups are stored in your Windows user profile. Updates are checked at startup and under Settings → Storage → App updates. Install an available update and restart the scanner when ready.
+### Optional connections
 
-## Support and releases
+Sign in under **Settings → Archidekt** to sync decks. For AI reviews, enter your own OpenAI project API key under **Settings → ChatGPT**. Reviews send deck and relevant collection data to OpenAI and may incur API charges.
 
-See [Releases](https://github.com/JaxsonYehNah/mtgcardscanner/releases) for downloads and changes. Report bugs through [Issues](https://github.com/JaxsonYehNah/mtgcardscanner/issues).
+### Updates
 
-This repository distributes the compiled application. The application's source code is proprietary. Magic: The Gathering is a trademark of Wizards of the Coast. MTG Card Scanner is an independent companion application.
+BinderMage checks for updates at startup. You can also open **Settings → Storage → App updates** and select **Check for updates**. When an update is ready, choose **Install update**, then **Restart now**.
+
+---
+
+<sub>BinderMage is an independent companion app for Magic: The Gathering players. It is unofficial and is not affiliated with or endorsed by Wizards of the Coast. This repository distributes compiled releases. BinderMage source code is proprietary.</sub>
