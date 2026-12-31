@@ -5,7 +5,7 @@
 <p align="center"><strong>Card scanner &amp; collection manager</strong><br><em>Every card has its place.</em></p>
 
 <p align="center">
-  <a href="https://github.com/JaxsonYehNah/BinderMage/releases/latest"><strong>Download BinderMage for Windows ↗</strong></a>
+  <a href="https://github.com/JaxsonYehNah/BinderMage/releases/latest/download/BinderMage-Setup.exe"><strong>Download BinderMage for Windows ↗</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/JaxsonYehNah/BinderMage/releases">Release notes</a>
   &nbsp; · &nbsp; <a href="https://github.com/JaxsonYehNah/BinderMage/issues">Report an issue</a>
 </p>
@@ -22,11 +22,13 @@ Scan a stack of Magic: The Gathering cards, check each printing and see which ca
 
 ## Get started
 
-1. Download the **setup EXE** from the [latest release](https://github.com/JaxsonYehNah/BinderMage/releases/latest) on a 64-bit Windows 10 or 11 PC. Windows may show an unknown publisher prompt because the installer is unsigned.
+1. Run [BinderMage-Setup.exe](https://github.com/JaxsonYehNah/BinderMage/releases/latest/download/BinderMage-Setup.exe) on a 64-bit Windows 10 or 11 PC with internet access. Windows may show an unknown publisher prompt because the installer is unsigned.
 2. Open **BinderMage** from the Start menu and choose a webcam in **Settings → Scanner**.
 3. Scan a few cards, confirm their printings and save the batch to a folder.
 
 Your collection, backups and preferences live in your Windows profile. Card images are cached as you browse. You can download the artwork for offline use in **Settings → Storage**.
+
+The **497 KB installer** checks this PC for existing files. A fresh installation downloads about 80 MB with a compatible .NET 8 Desktop runtime or 153 MB with the bundled runtime.
 
 ### Optional connections
 
@@ -34,7 +36,9 @@ Sign in under **Settings → Archidekt** to sync decks. For AI reviews, enter yo
 
 ### Updates
 
-BinderMage checks for updates at startup. You can also open **Settings → Storage → App updates** and select **Check for updates**. When an update is ready, choose **Install update**, then **Restart now**.
+Already using **MTG Card Scanner**? Run the new installer to reuse your existing files, or accept the one-time full update in the old app. Your collection and settings carry over.
+
+BinderMage checks for updates at startup. It reuses matching files and downloads changed files from the signed release. You can also open **Settings → Storage → App updates** and select **Check for updates**. When an update is ready, choose **Install update**, then **Restart now**.
 
 ---
 
