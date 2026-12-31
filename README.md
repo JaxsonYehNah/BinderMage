@@ -23,19 +23,21 @@ Scan a stack of Magic: The Gathering cards, check each printing and see which ca
 ## Get started
 
 1. Run [BinderMage-Setup.exe](https://github.com/JaxsonYehNah/BinderMage/releases/latest/download/BinderMage-Setup.exe) on a 64-bit Windows 10 or 11 PC with internet access. Windows may show an unknown publisher prompt because the installer is unsigned.
-2. Open **BinderMage** from the Start menu and choose a webcam in **Settings → Scanner**.
+2. Choose whether to add a desktop shortcut. Open **BinderMage** from Start or the shortcut and choose a webcam in **Settings → Scanner**.
 3. Scan a few cards, confirm their printings and save the batch to a folder.
 
 Your collection, backups and preferences live in your Windows profile. Card images are cached as you browse. You can download the artwork for offline use in **Settings → Storage**.
 
-The **502 KB installer** checks this PC for existing files. A fresh installation downloads about 80 MB with a compatible .NET 8 Desktop runtime or 153 MB with the bundled runtime.
+The **503 KB installer** checks this PC for existing files. A fresh installation downloads about 80 MB with a compatible .NET 8 Desktop runtime or 153 MB with the bundled runtime.
 
 ### Where your files live
 
-- **Application** — `%LOCALAPPDATA%\Programs\BinderMage`
+- **Application** — `%LOCALAPPDATA%\Programs\BinderMage\BinderMage.exe`
 - **Collection, backups and artwork** — `%LOCALAPPDATA%\BinderMage`
 
-Setup or the first restart after updating moves the previous default folders automatically. Close other scanner windows and pause artwork downloads before restarting. If both locations contain libraries, BinderMage preserves both and asks you to review them. Custom library paths stay in place.
+Setup or the first restart after updating moves the previous default folders automatically. BinderMage retries temporary file locks. If the installation folder stays busy, the app can open in place and try the move on the next launch. If both locations contain libraries, BinderMage preserves both and asks you to review them. Custom library paths stay in place.
+
+Opening BinderMage again restores the existing window. Updates refresh existing shortcuts. If a pinned icon still has the old logo, unpin it and pin **BinderMage** again from Start.
 
 ### Optional connections
 
