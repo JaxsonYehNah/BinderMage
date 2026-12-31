@@ -28,7 +28,14 @@ Scan a stack of Magic: The Gathering cards, check each printing and see which ca
 
 Your collection, backups and preferences live in your Windows profile. Card images are cached as you browse. You can download the artwork for offline use in **Settings → Storage**.
 
-The **497 KB installer** checks this PC for existing files. A fresh installation downloads about 80 MB with a compatible .NET 8 Desktop runtime or 153 MB with the bundled runtime.
+The **502 KB installer** checks this PC for existing files. A fresh installation downloads about 80 MB with a compatible .NET 8 Desktop runtime or 153 MB with the bundled runtime.
+
+### Where your files live
+
+- **Application** — `%LOCALAPPDATA%\Programs\BinderMage`
+- **Collection, backups and artwork** — `%LOCALAPPDATA%\BinderMage`
+
+Setup or the first restart after updating moves the previous default folders automatically. Close other scanner windows and pause artwork downloads before restarting. If both locations contain libraries, BinderMage preserves both and asks you to review them. Custom library paths stay in place.
 
 ### Optional connections
 
